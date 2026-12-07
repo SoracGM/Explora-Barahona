@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Explora Barahona</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/principal.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Explora Barahona</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="lugares.html">Lugares</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes preguntas o deseas conocer más sobre Barahona? Escríbenos.</p>
+        </section>
+
+        <section class="formulario">
+            <form id="formulario-contacto">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+                <p id="respuesta-formulario" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Explora Barahona</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE lugares SYSTEM "datos.dtd">
+
+<lugares>
+
+    <lugar>
+        <nombre>Playa San Rafael</nombre>
+        <ubicacion>Paraíso, Barahona</ubicacion>
+        <tipo>Playa y río</tipo>
+        <descripcion>Hermosa playa donde las aguas del río San Rafael se encuentran con el mar Caribe.</descripcion>
+    </lugar>
+
+    <lugar>
+        <nombre>Los Patos</nombre>
+        <ubicacion>Paraíso, Barahona</ubicacion>
+        <tipo>Río</tipo>
+        <descripcion>Uno de los ríos más conocidos de la región, famoso por sus aguas cristalinas.</descripcion>
+    </lugar>
+
+    <lugar>
+        <nombre>Playa El Quemaito</nombre>
+        <ubicacion>Barahona</ubicacion>
+        <tipo>Playa</tipo>
+        <descripcion>Playa de ambiente tranquilo y aguas del mar Caribe.</descripcion>
+    </lugar>
+
+    <lugar>
+        <nombre>Villa Miriam</nombre>
+        <ubicacion>San Rafael, Barahona</ubicacion>
+        <tipo>Balneario</tipo>
+        <descripcion>Espacio natural rodeado de vegetación y piscinas alimentadas por agua de río.</descripcion>
+    </lugar>
+
+    <lugar>
+        <nombre>Bahía de las Águilas</nombre>
+        <ubicacion>Pedernales</ubicacion>
+        <tipo>Playa</tipo>
+        <descripcion>Impresionante playa de aguas transparentes y paisajes naturales.</descripcion>
+    </lugar>
+
+    <lugar>
+        <nombre>Mirador de Paraíso</nombre>
+        <ubicacion>Paraíso, Barahona</ubicacion>
+        <tipo>Mirador natural</tipo>
+        <descripcion>Lugar desde donde se pueden apreciar hermosos paisajes de la costa y las montañas.</descripcion>
+    </lugar>
+
+</lugares>

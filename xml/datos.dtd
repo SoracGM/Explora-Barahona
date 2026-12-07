@@ -1,0 +1,7 @@
+
+<!ELEMENT lugares (lugar+)>
+<!ELEMENT lugar (nombre, ubicacion, tipo, descripcion)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT ubicacion (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
